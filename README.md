@@ -2,7 +2,7 @@
 
 A live **arranger** for MIDI keyboard players: play chords with your left hand and a full backing band follows you in real time. Switch Intro / Main A–D / Fill / Break / Ending on the fly, and let the generative layer keep the grooves from looping identically.
 
-**Live version:** https://droogia.github.io/arranging-gizmo/
+**Play live at  https://droogia.github.io/arranging-gizmo/**
 
 Current version: **v0.1** (HTML/JS prototype). The final target is a VST3 plugin and a standalone app with a VST3 host. See [DESIGN.md](DESIGN.md).
 
@@ -19,7 +19,7 @@ Current version: **v0.1** (HTML/JS prototype). The final target is a VST3 plugin
 
 ## Usage
 
-1. Open `index.html` in Chrome or Edge (Web MIDI), or use the live version.
+1. Play live at https://droogia.github.io/arranging-gizmo/ (Chrome or Edge, for Web MIDI), or open `index.html` locally.
 2. Click once to enable audio, then choose your MIDI input (and optionally a MIDI output).
 3. Arm **SYNC START** and play a chord left of the red split line.
 4. No keyboard at hand? Use the on-screen keyboard or the computer keys: `Z S X D C V G B H N J M` for chords, `Q 2 W 3 E R …` for melody, `Space` for start/stop.
